@@ -17,13 +17,14 @@ node bin/identidad.cjs crear myagent --hibrida  # hybrid (Ed25519 + ML-DSA-65, q
 node bin/identidad.cjs ver myagent
 ```
 
-## Use it, but you can't copy how it works
+## Use it — the mechanism is protected
 
-This download is an armored build: the real engine ships encrypted and runs only when intact;
-editing it or opening it with a debugger does not run the real engine; and it binds to its
-install, so a copied folder stops working and you must download a fresh copy here. Honest
-limit: nothing on someone else's machine is 100% reverse-proof — this stops casual copying and
-automated analysis, with no server needed.
+The engine ships **encrypted** and runs only when the file is intact. If it is edited or opened
+with a debugger, it does not run the real engine — so **how it works cannot be read or copied**.
+
+Honest limit: the download is free, so the file itself can be copied like any file; what is
+protected is the *mechanism* (how it works), not the bytes. No software that runs on someone
+else's machine is 100% reverse-proof given unlimited effort. No server required.
 
 ## License
 
