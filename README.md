@@ -28,4 +28,4 @@ else's machine is 100% reverse-proof given unlimited effort. No server required.
 
 ## License
 
-See `LICENSE`.
+PolyForm Noncommercial 1.0.0. Commercial use requires a paid license. Copyright 2026 Marianela Bourgault.
