@@ -1,5 +1,11 @@
 # Agent Identity (identidad)
 
+![identidad — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — **Zero forgeries** after a 14-case red team (forge/replay/expiry/decoy). Ed25519 + optional post-quantum. 43/43 tests. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 A portable, signed identity for each AI agent. It produces proofs that are bound to a
 one-time challenge, an audience and an expiry, so a proof cannot be reused on another
 platform or replayed later. A proof can also be bound to the agent's current tool set.
